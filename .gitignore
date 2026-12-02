@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+data/
+runs/
+outputs/
+torch_cache/
+*.pth
+*.pt
+*.zip
+*.segy
+*.sgy

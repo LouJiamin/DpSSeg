@@ -1,0 +1,2 @@
+-r requirements.txt
+segmentation-models-pytorch==0.3.4
